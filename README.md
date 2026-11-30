@@ -1,6 +1,6 @@
 # 2026机场推荐|稳定|高速|按量计费|高性价比|专线|通用订阅
 
-> 最后更新于2026.11.22
+> 最后更新于2026.11.30
 
 ## 前言
 
@@ -171,99 +171,56 @@ IEPL/IPLC专线</br>
 
 [点击访问宝可梦](https://web1.52pokemon.cc/#/register?code=5CGeW0Id)
 
+## 四、flybit
 
-## 四、龙猫云
+最新地址:
 
-最新地址：
+[flybit官网](https://www.fastfastfast.best/register?code=IEXOJC66)
 
-[龙猫云官网](https://w01.lmspeed.co/register?aff=nzlhpPpj)
+[flybit官网备用地址1](https://666.fastfastfast.buzz/register?code=IEXOJC66)
 
-[龙猫云备用地址](https://web01.totorocloud.net/register?aff=WfWp6djT)
+[flybit官网备用地址2](https://goflybit.com/#/register?code=IEXOJC66)
 
+> flybit机场是一家主打高性价比的机场，提供IEPL专线节点，即使在晚高峰也能保证稳定的连接速度。最低套餐仅需15元/月，包含128G流量，非常适合对流量需求适中但追求稳定体验的用户，近期升级为国内中转。
 
-> **龙猫云(TotoroCloud)**，一家全部IPLC 专线节点机场，对 **Netflix、Disney+ 流媒体和 ChatGPT** 提供很好的解锁支持。龙猫云机场官方提供了详细的视频、文档以及贴心的客服支持
+:rocket:设备：不限制，支持家庭成员共享。
+
+:rocket:媒体：解锁流媒体,ChatGPT。
+
+:rocket:传输：SS协议 | Secure隧道。
+
+:rocket:**国内中转线路**，相比海外中转快速稳定。
+
+:rocket:支持微信、支付宝。
+
+:rocket:节点: 香港、美国、日本、韩国、新加坡、印度、德国、英国等40+节点；包含中转节点和**专线**节点。
+
+:rocket:即将推出独享住宅代理ip 20~30/月
+
+🚫 新疆地区不要购买
+
+**flybit套餐**
+> 提供1天2G免费试用；
 >
-> 成立时间：2023
->
-> tg群组人数7k+
+>  
+> 优惠码(九折)：flybit
 
-:rocket:**IPLC** 全专线节点，原生IP，**最高速率可达到2000Mbps**。
+- 按量付费（不限时，用完再续）
 
-:rocket:全节点支持流媒体解锁（包括Netflix , Disney+, HBO等）。
+| 套餐    | 128GB  | 256GB  | 512GB  | 1024GB  |
+| ------- | ---- | ------ | ------ | ------ |
+| 价格    | ￥36  | ￥68   | ￥128 | ￥238   |
+| 1GB价格 | ￥0.28  | ￥0.26 | ￥0.25 | ￥0.23 |
 
-:rocket:完美解锁ChatGPT，Gemini，Claude。支持Tiktok本土短视频运营和直播。
+- 按月付费
 
-:rocket:晚高峰不限速，所有套餐x1倍率。
+| 套餐 | 128G/月 | 192G/月 | 256G/月 | 512G/月 |
+| ---- | ------ | ------- | ------- | ------- |
+| 价格 | ￥15  | ￥22  | ￥28    | ￥52  |
 
-:rocket:机场主已移民海外，线路稳定风险小。
+[点击访问flybit](https://www.fastfastfast.best/register?code=hPcvpAwE)
 
-:warning::warning::warning:为了应对现在复杂的审查，并防止订阅链接被恶意使用、举报或攻击，龙猫云关闭订阅链接复制功能，不再支持所有第三方客户端（如 Clash, Shadowrocket 等），**需使用龙猫云自研客户端**。
-
-**龙猫云套餐**
-
-> 季付 - 9折优惠	半年付 - 85折优惠	年付 - 8折优惠
-
-
-| 套餐 | 100G/月 | 200G/月 | 400G/月 | 1000G/月 |
-| ---- | ------- | ------- | ------- | -------- |
-| 价格 | ￥15    | ￥30    | ￥60    | ￥120    |
-
-[点击访问龙猫云](https://w01.lmspeed.co/register?aff=nzlhpPpj)
-
-## 五、ofoNET
-
-最新地址：
-
-[ofoNET官网](https://43.154.124.197:4801/#/register?code=vxyPVdur)
-
-[ofoNET备用地址](https://67.230.161.91:4802/#/register?code=vxyPVdur)
-
-[ofoNET备用地址2](https://www.ofo002.com/#/register?code=vxyPVdur)
-
-> ofoNET 机场是一家 2025 年新开业的机场加速器，早期套餐分为公网隧道中转，后来线路升级为三网入口的 IEPL 专线网络，性价比相对不错，Shadowsocks 协议，有新手定制三端支持。
->
-> 节点支持 Netflix、Disney+ 流媒体解锁、TikTok、ChatGPT 解锁等，解锁体验整体表现不错。
-
-:rocket:设备限制：最低允许**10**台设备同时在线。
-
-:rocket:解锁支持：流媒体 & 全球 AI 创作。
-
-:rocket:线路等级： **顶级专线**，包含**家宽**节点。
-
-:rocket:倍率：全节点**无倍率**，​1.0x 标准计费，**买多少用多少**。
-
-⚠️初级套餐无家宽节点
-
-**ofoNET套餐**
-
->
-> 🎉 双11 限时 85 折
-> 
-> ⏰ 活动时间：11 月 8 日 00:00 – 11 月 14 日 23:59（北京时间）
->
-> 🎟 优惠码：SHUANG11
-> 
-> ✅ 全部套餐、全部付费周期都能用，直接打 85 折
->
-> ✅ 每个账号限用 1 次
->
-> 📝 用法：购买套餐时在「优惠码」一栏填 SHUANG11，验证通过后再付款
->
-
-
-
-- **套餐详情**
-
-|          | 150G/月 | 300G/月 | 600G/月 |
-| -------- | ------- | ------- | -------- |
-| **月付** | ¥12.87  | ¥25.99  | ¥51.99   |
-| **季付** | ¥35.09  | ¥74.09  | ¥154.69  |
-| **年付** | ¥129.99 | ¥259.99 | ¥519.99  |
-
-[点击访问ofoNET](https://43.154.124.197:4801/#/register?code=tlgU0dvV)
-
-
-## 六、夜煞云
+## 五、夜煞云
 
 最新地址:
 
@@ -316,52 +273,95 @@ IEPL/IPLC专线</br>
 
 [点击访问夜煞云](https://1.yeshayun.com/#/register?code=cJwt6H9d)
 
-## 七、flybit
+## 六、龙猫云
 
-最新地址:
+最新地址：
 
-[flybit官网](https://www.fastfastfast.best/register?code=IEXOJC66)
+[龙猫云官网](https://w01.lmspeed.co/register?aff=nzlhpPpj)
 
-[flybit官网备用地址1](https://666.fastfastfast.buzz/register?code=IEXOJC66)
+[龙猫云备用地址](https://web01.totorocloud.net/register?aff=WfWp6djT)
 
-[flybit官网备用地址2](https://goflybit.com/#/register?code=IEXOJC66)
 
-> flybit机场是一家主打高性价比的机场，提供IEPL专线节点，即使在晚高峰也能保证稳定的连接速度。最低套餐仅需15元/月，包含128G流量，非常适合对流量需求适中但追求稳定体验的用户。
-
-:rocket:设备：不限制，支持家庭成员共享。
-
-:rocket:媒体：解锁流媒体,ChatGPT。
-
-:rocket:传输：SS协议 | Secure隧道。
-
-:rocket:支持微信、支付宝。
-
-:rocket:节点: 香港、美国、日本、韩国、新加坡、印度、德国、英国等40+节点。包含中转节点和**专线**节点。
-
-🚫 新疆地区不要购买
-
-**flybit套餐**
-
-> 提供1天2G免费试用；
+> **龙猫云(TotoroCloud)**，一家全部IPLC 专线节点机场，对 **Netflix、Disney+ 流媒体和 ChatGPT** 提供很好的解锁支持。龙猫云机场官方提供了详细的视频、文档以及贴心的客服支持
 >
+> 成立时间：2023
 >
-> 优惠码(九折)：flybit
+> tg群组人数7k+
 
-- **按量付费**（不限时，用完再续）
+:rocket:**IPLC** 全专线节点，原生IP，**最高速率可达到2000Mbps**。
 
-| 套餐    | 128GB  | 256GB  | 512GB   | 1024GB |
-| ------- | ------ | ------ | ------- | ------ |
-| 价格    | ￥36   | ￥68   | ￥128元 | ￥238  |
-| 1GB价格 | ￥0.28 | ￥0.26 | ￥0.25  | ￥0.23 |
+:rocket:全节点支持流媒体解锁（包括Netflix , Disney+, HBO等）。
 
-- **按月付费**
+:rocket:完美解锁ChatGPT，Gemini，Claude。支持Tiktok本土短视频运营和直播。
 
-| 套餐 | 128G/月 | 192G/月 | 256G/月 | 512G/月 |
-| ---- | ------- | ------- | ------- | ------- |
-| 价格 | ￥15    | ￥22    | ￥28    | ￥52    |
+:rocket:晚高峰不限速，所有套餐x1倍率。
 
-[点击访问flybit](https://www.fastfastfast.best/register?code=hPcvpAwE)
+:rocket:机场主已移民海外，线路稳定风险小。
 
+:warning::warning::warning:为了应对现在复杂的审查，并防止订阅链接被恶意使用、举报或攻击，龙猫云关闭订阅链接复制功能，不再支持所有第三方客户端（如 Clash, Shadowrocket 等），**需使用龙猫云自研客户端**。
+
+**龙猫云套餐**
+
+> 季付 - 9折优惠	半年付 - 85折优惠	年付 - 8折优惠
+
+
+| 套餐 | 100G/月 | 200G/月 | 400G/月 | 1000G/月 |
+| ---- | ------- | ------- | ------- | -------- |
+| 价格 | ￥15    | ￥30    | ￥60    | ￥120    |
+
+[点击访问龙猫云](https://w01.lmspeed.co/register?aff=nzlhpPpj)
+
+## 七、ofoNET
+
+最新地址：
+
+[ofoNET官网](https://43.154.124.197:4801/#/register?code=vxyPVdur)
+
+[ofoNET备用地址](https://67.230.161.91:4802/#/register?code=vxyPVdur)
+
+[ofoNET备用地址2](https://www.ofo002.com/#/register?code=vxyPVdur)
+
+> ofoNET 机场是一家 2025 年新开业的机场加速器，早期套餐分为公网隧道中转，后来线路升级为三网入口的 IEPL 专线网络，性价比相对不错，Shadowsocks 协议，有新手定制三端支持。
+>
+> 节点支持 Netflix、Disney+ 流媒体解锁、TikTok、ChatGPT 解锁等，解锁体验整体表现不错。
+
+:rocket:设备限制：最低允许**10**台设备同时在线。
+
+:rocket:解锁支持：流媒体 & 全球 AI 创作。
+
+:rocket:线路等级： **顶级专线**，包含**家宽**节点。
+
+:rocket:倍率：全节点**无倍率**，​1.0x 标准计费，**买多少用多少**。
+
+⚠️初级套餐无家宽节点
+
+**ofoNET套餐**
+
+>
+> 🎉 双11 限时 85 折
+> 
+> ⏰ 活动时间：11 月 8 日 00:00 – 11 月 14 日 23:59（北京时间）
+>
+> 🎟 优惠码：SHUANG11
+> 
+> ✅ 全部套餐、全部付费周期都能用，直接打 85 折
+>
+> ✅ 每个账号限用 1 次
+>
+> 📝 用法：购买套餐时在「优惠码」一栏填 SHUANG11，验证通过后再付款
+>
+
+
+
+- **套餐详情**
+
+|          | 150G/月 | 300G/月 | 600G/月 |
+| -------- | ------- | ------- | -------- |
+| **月付** | ¥12.87  | ¥25.99  | ¥51.99   |
+| **季付** | ¥35.09  | ¥74.09  | ¥154.69  |
+| **年付** | ¥129.99 | ¥259.99 | ¥519.99  |
+
+[点击访问ofoNET](https://43.154.124.197:4801/#/register?code=tlgU0dvV)
 
 
 ## 八、SsdAirport
