@@ -1,6 +1,6 @@
 # 2026机场推荐|稳定|高速|按量计费|高性价比|专线|通用订阅
 
-> 最后更新于2026.12.2
+> 最后更新于2026.12.10
 
 ## 前言
 
@@ -123,9 +123,9 @@ IEPL/IPLC专线</br>
 
 最新地址：
 
-[宝可梦官网](https://web1.52pokemon.cc/#/register?code=5CGeW0Id)
+[宝可梦官网](https://love3.p6m6.com/#/register?code=D7GNqF9a)
 
-[宝可梦备用地址1](https://web2.52pokemon66.cc/register?code=5CGeW0Id)
+[宝可梦备用地址1](https://web3.52pokemon66.cc/register?code=5CGeW0Id)
 
 > 全系标配 IEPL、IPLC 专线，不经过公网防火墙，部分套餐限速 500Mbps，确保了晚高峰时段的低延迟与高速率。支持 ChatGPT、流媒体解锁，新疆可用。
 >
@@ -168,15 +168,15 @@ IEPL/IPLC专线</br>
 | ---- | ------ | ------- | ------- | ------- |
 | 价格 | ￥8.8  | ￥19.9  | ￥29.9  | ￥59.9  |
 
-[点击访问宝可梦](https://web1.52pokemon.cc/#/register?code=5CGeW0Id)
+[点击访问宝可梦](https://love3.p6m6.com/#/register?code=D7GNqF9a)
 
 ## 四、flybit
 
 最新地址:
 
-[flybit官网](https://www.fastfastfast.best/register?code=IEXOJC66)
+[flybit官网](https://888.fastfastfast.buzz/register?code=IEXOJC66)
 
-[flybit官网备用地址1](https://666.fastfastfast.buzz/register?code=IEXOJC66)
+[flybit官网备用地址1](https://best.bestbestbestbest.best/register?code=IEXOJC66)
 
 [flybit官网备用地址2](https://goflybit.com/#/register?code=IEXOJC66)
 
@@ -215,7 +215,7 @@ IEPL/IPLC专线</br>
 | ---- | ------ | ------- | ------- | ------- |
 | 价格 | ￥15  | ￥22  | ￥28    | ￥52  |
 
-[点击访问flybit](https://www.fastfastfast.best/register?code=hPcvpAwE)
+[点击访问flybit](https://888.fastfastfast.buzz/register?code=IEXOJC66)
 
 ## 五、夜煞云
 
