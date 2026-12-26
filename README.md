@@ -350,7 +350,7 @@ IEPL/IPLC专线</br>
 
 最新地址：
 
-[SsdAirport官网](https://ssdayoo.com?path=register&code=zotQe5d5)
+[SsdAirport官网](https://www.ssdayoo.com?path=register&code=zotQe5d5)
 
 > SsdAirport于2024年4月开业的机场。
 >
@@ -390,7 +390,7 @@ IEPL/IPLC专线</br>
 | ---- | ------- | ------- | ------- |
 | 价格 | ￥8.88  | ￥17.88 | ￥34.88 |
 
-[点击访问SsdAirport](https://ssdayoo.com?path=register&code=zotQe5d5)
+[点击访问SsdAirport](https://www.ssdayoo.com?path=register&code=zotQe5d5)
 
 
 ## 九、八戒机场
